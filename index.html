@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KDBOY | Productivity App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="app">
+        <header>
+            <h1>Task Manager</h1>
+            <p>Organize your day. Get things done.</p>
+        </header>
+
+        <form id="task-form">
+            <input id="task-input" type="text" placeholder="What needs to be done?" required>
+            <select id="category">
+                <option>Work</option>
+                <option>Personal</option>
+                <option>Study</option>
+            </select>
+            <input id="due-date" type="date">
+            <button type="submit">Add Task</button>
+        </form>
+
+        <input id="search" type="search" placeholder="Search tasks...">
+
+        <nav class="filters">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="completed">Completed</button>
+        </nav>
+
+        <ul id="task-list"></ul>
+        <p id="empty-message">No tasks yet. Add your first task.</p>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
